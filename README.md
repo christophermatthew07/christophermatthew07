@@ -14,7 +14,7 @@ My main areas of interest are:
 - Electrical Energy Systems and Energy Conversion
 - Battery Systems and Battery Management
 - Power Electronics
-- Electrical Machines and Motor Control
+- Electrical Machines and Motor Control for Robotics
 
 ---
 
