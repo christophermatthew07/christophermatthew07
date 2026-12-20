@@ -56,9 +56,9 @@ A local web application developed as my CS50x final project. It processes measur
 
 ## Tools
 
-**Programming:** Python · C · MATLAB
+**Programming:** Python · C / C++ · MATLAB
 
-**Modelling and simulation:** MATLAB/Simulink · SciPy · Matplotlib
+**Modelling and simulation:** MATLAB/Simulink · SciPy · Matplotlib · NumPy 
 
 **Software development:** Flask · SQLite · Git
 
